@@ -1,0 +1,111 @@
+/* ===== GLOBAL ===== */
+
+body {
+  background-color: #e9f1f7; /* soft professional blue */
+  font-family: "Times New Roman", Times, serif;
+  line-height: 1.7;
+  color: #222;
+}
+
+/* wider, professional reading area */
+.main-column {
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+/* ===== HEADER ===== */
+
+#assign_header {
+  margin-top: 20px;
+  margin-bottom: 32px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #c6d4df;
+}
+
+#assign_header h1 {
+  font-size: 2.2rem;
+  font-family: Georgia, serif; /* strong-serif headline */
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  color: #1d3557;
+  margin-bottom: 6px;
+}
+
+.byline {
+  font-style: italic;
+  color: #444;
+  margin-bottom: 2px;
+}
+
+.date {
+  color: #666;
+  font-size: 0.95rem;
+  margin-bottom: 0;
+}
+
+/* ===== SECTION BLOCKS ===== */
+
+.section-block {
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+
+.section-block h2 {
+  font-size: 1.4rem;
+  font-family: Georgia, serif;
+  font-weight: 700;
+  color: #1f487e;
+  margin-bottom: 10px;
+  padding-left: 10px;
+  border-left: 3px solid #1f487e;
+}
+
+/* ===== CHART CONTAINERS ===== */
+
+.chart {
+  background-color: #ffffff;
+  padding: 12px 14px;
+  border-radius: 6px;
+  border: 1px solid #d3dbe3;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+  margin: 20px 0;
+}
+
+.chart-caption {
+  font-size: 0.9rem;
+  color: #555;
+  margin-top: 8px;
+}
+
+/* ===== BLOCKQUOTES ===== */
+
+blockquote {
+  margin: 18px 0;
+  padding: 12px 14px;
+  border-left: 4px solid #1f487e;
+  background: #f5f9fc;
+  font-style: italic;
+  color: #333;
+}
+
+/* ===== FOOTER ===== */
+
+.footer-note {
+  font-size: 0.85rem;
+  color: #666;
+  border-top: 1px solid #c6d4df;
+  padding-top: 10px;
+  margin-top: 40px;
+}
+
+/* ===== LINKS ===== */
+
+a {
+  color: #1f487e;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+  color: #16375f;
+}
